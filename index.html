@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>228 // УЗЕЛ СВЯЗИ</title>
+    <style>
+        body {
+            background-color: #030303;
+            color: #d4d4d4;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+        /* Лёгкий эффект старого монитора */
+        body::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+            background-size: 100% 4px;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 600px;
+            text-align: center;
+            z-index: 1;
+        }
+
+        .logo {
+            font-size: 56px;
+            font-weight: bold;
+            letter-spacing: 15px;
+            color: #ffffff;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+            margin-bottom: 30px;
+        }
+
+        .terminal-box {
+            border: 1px solid #222;
+            background-color: #080808;
+            padding: 25px;
+            text-align: left;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+        }
+
+        .line {
+            margin: 10px 0;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .highlight {
+            color: #ff4444;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 8px;
+            height: 15px;
+            background-color: #d4d4d4;
+            animation: blink 1s infinite;
+            vertical-align: middle;
+        }
+
+        @keyframes blink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">228</div>
+        <div class="terminal-box">
+            <div class="line">> СОЕДИНЕНИЕ УСТАНОВЛЕНО...</div>
+            <div class="line">> СТАТУС: <span class="highlight">ДОСТУП ОГРАНИЧЕН</span></div>
+            <div class="line">> ИСТИНА НЕ ЛЕЖИТ НА ПОВЕРХНОСТИ. ПРОВЕРЬ ИСХОДНЫЙ КОД И КОНСОЛЬ.<span class="cursor"></span></div>
+        </div>
+    </div>
+
+    <!-- 
+    ====================================================================
+    [ЗАШИФРОВАННЫЙ БЛОК ДАННЫХ]
+    АЛГОРИТМ: ШИФР ВИЖЕНЕРА (РУССКИЙ АЛФАВИТ: АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ)
+    
+    ШИФРОТЕКСТ:
+    [СЮДА_ВСТАВИМ_ТВОЙ_ЗАШИФРОВАННЫЙ_ТЕКСТ]
+    ====================================================================
+    -->
+
+    <script>
+        console.clear();
+        console.log("%c[CICADA 228 // СИСТЕМА]", "color: #ff4444; font-size: 20px; font-weight: bold;");
+        console.log("%cТы нашёл консоль. Отлично.", "color: #ffffff; font-size: 14px;");
+        console.log("1. Забери шифротекст из исходного кода этой страницы (Ctrl+U).");
+        console.log("2. Вспомни числа из первого файла: 19-15-12-15-22-5-10.");
+        console.log("3. Переведи их в буквы алфавита — это твой ключ для шифра Виженера.");
+    </script>
+
+</body>
+</html>
